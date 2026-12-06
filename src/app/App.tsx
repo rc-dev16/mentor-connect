@@ -2,7 +2,8 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClientProvider } from "@tanstack/react-query";
 import { queryClient } from "@/data/query-client";
-import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Landing from "@/pages/Landing";
 import NotFound from "@/pages/NotFound";
 import { LoginRoute } from "@/auth/routes/LoginRoute";
 import { menteeRoutes } from "@/app/routes/mentee.routes";
@@ -14,7 +15,7 @@ const App = () => (
       <Toaster />
       <BrowserRouter>
         <Routes>
-          <Route path="/" element={<Navigate to="/login" replace />} />
+          <Route path="/" element={<Landing />} />
           <Route path="/login/*" element={<LoginRoute />} />
           {menteeRoutes}
           {mentorRoutes}

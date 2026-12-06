@@ -1,4 +1,6 @@
 import { type FormEvent, useState } from "react";
+import { ArrowLeft } from "lucide-react";
+import { Link } from "react-router-dom";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { useToast } from "@/hooks/use-toast";
@@ -85,6 +87,15 @@ const Login = () => {
       <div className="w-full flex justify-center px-4 md:px-8 lg:px-12">
         <Card className="w-full max-w-3xl py-6">
           <CardHeader className="space-y-2 text-center">
+            <div className="flex justify-start pb-2">
+              <Link
+                to="/"
+                className="inline-flex items-center gap-1.5 text-xs font-medium text-muted-foreground transition-colors hover:text-foreground"
+              >
+                <ArrowLeft className="h-3.5 w-3.5" />
+                Back to overview
+              </Link>
+            </div>
             <div className="flex items-center justify-center mb-6 gap-3">
               <img src="/mm.png" alt="Mentor-Connect Logo" className="h-16 w-auto" />
               <h1 className="text-2xl font-black text-primary uppercase tracking-wide" style={{ fontFamily: 'Inter, system-ui, sans-serif' }}>Mentor-Connect</h1>

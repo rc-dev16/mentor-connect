@@ -15,7 +15,7 @@ const NotFound = () => {
         <h1 className="text-4xl font-bold text-foreground">404</h1>
         <p className="text-xl text-muted-foreground">Oops! Page not found</p>
         <Button asChild variant="outline">
-          <Link to="/login">Return to Home</Link>
+          <Link to="/">Return to Home</Link>
         </Button>
       </div>
     </div>
